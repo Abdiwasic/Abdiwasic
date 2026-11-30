@@ -61,11 +61,11 @@ const developer = {
 
 ### Databases
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql"/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres"/>
 
 ### Developer Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,npm,vscode,linux"/>
+<img src="https://skillicons.dev/icons?i=git,github,npm,vscode,apple"/>
 
 ---
 
