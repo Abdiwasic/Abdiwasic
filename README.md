@@ -25,27 +25,7 @@
 ## ❯ Technical Arsenal
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LANGUAGES_%26_FRONTEND-080E0B?style=for-the-badge&labelColor=080E0B&color=080E0B"/>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,html,css,react,tailwind,vite,webpack&theme=dark" width="65%"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/BACKEND_%26_DATABASES-080E0B?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=dark" width="32.5%"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/DEVELOPMENT_ENVIRONMENT-080E0B?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,npm,vscode,apple&theme=dark" width="40.625%"/>
+  <img src="./assets/tech-stack.svg" width="100%" alt="Technology stack"/>
 </p>
 
 ---
