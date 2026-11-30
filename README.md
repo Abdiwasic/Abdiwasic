@@ -81,12 +81,6 @@
   <img alt="Pac-Man contribution animation" src="https://raw.githubusercontent.com/Abdiwasic/Abdiwasic/output/pacman-contribution-graph-dark.svg"/>
 </picture>
 
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=39FF88&center=true&vCenter=true&width=600&lines=Learn.+Build.+Improve.+Repeat.;The+journey+is+just+getting+started." alt="Learn, build, improve, repeat"/>
-</p>
-
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="System status: continuously evolving"/>
 </p>
