@@ -1,32 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
   <defs>
-    <pattern id="rain" width="120" height="240" patternUnits="userSpaceOnUse">
-      <g fill="#16a34a" font-family="monospace" font-size="15">
-        <text x="8" y="0" writing-mode="tb">0100101101010010</text>
-        <text x="32" y="30" writing-mode="tb">1011010010101101</text>
-        <text x="56" y="-20" writing-mode="tb">1100101011010011</text>
-        <text x="80" y="45" writing-mode="tb">0011010100110101</text>
-        <text x="104" y="-40" writing-mode="tb">1010110110010101</text>
+    <pattern id="rain" width="150" height="300" patternUnits="userSpaceOnUse">
+      <g font-family="monospace" font-size="16">
+        <text x="10" y="-40" fill="#22c55e" writing-mode="tb">アイウエオカキクケコサシスセソ</text>
+        <text x="35" y="20" fill="#15803d" writing-mode="tb">タチツテトナニヌネノハヒフヘホ</text>
+        <text x="60" y="-80" fill="#39ff88" writing-mode="tb">マミムメモヤユヨラリルレロワ</text>
+        <text x="85" y="50" fill="#166534" writing-mode="tb">カキクケコサシスセソタチツテト</text>
+        <text x="110" y="-20" fill="#22c55e" writing-mode="tb">ナニヌネノハヒフヘホマミムメモ</text>
+        <text x="135" y="10" fill="#86efac" writing-mode="tb">ヤユヨラリルレロワヲンアイウエ</text>
       </g>
-      <animateTransform attributeName="patternTransform"
-        type="translate" from="0 -240" to="0 0"
-        dur="6s" repeatCount="indefinite"/>
+      <animateTransform
+        attributeName="patternTransform"
+        type="translate"
+        from="0 -300"
+        to="0 0"
+        dur="5s"
+        repeatCount="indefinite"/>
     </pattern>
+
     <radialGradient id="shadow">
       <stop offset="0%" stop-color="#020805"/>
-      <stop offset="75%" stop-color="#020805" stop-opacity=".95"/>
+      <stop offset="70%" stop-color="#020805" stop-opacity=".98"/>
       <stop offset="100%" stop-color="#020805" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
   <rect width="900" height="240" rx="12" fill="#020805"/>
-  <rect width="900" height="240" rx="12" fill="url(#rain)" opacity=".5"/>
+  <rect width="900" height="240" rx="12" fill="url(#rain)" opacity=".65"/>
   <ellipse cx="450" cy="120" rx="390" ry="105" fill="url(#shadow)"/>
 
   <text x="450" y="110" text-anchor="middle"
     fill="#39ff88" font-family="monospace"
-    font-size="36" font-weight="bold">
-    ABDIWASIC KHADAR
+    font-size="42" font-weight="bold">
+    Abdiwasic Khadar
   </text>
 
   <text x="450" y="148" text-anchor="middle"
@@ -35,7 +41,8 @@
   </text>
 
   <rect x="444" y="172" width="12" height="4" fill="#39ff88">
-    <animate attributeName="opacity" values="1;0;1"
-      dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+      values="1;0;1" dur="1.2s"
+      repeatCount="indefinite"/>
   </rect>
 </svg>
