@@ -24,44 +24,29 @@
 
 ## ❯ Technical Arsenal
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://img.shields.io/badge/01%20%2F%20LANGUAGES-101C15?style=for-the-badge&logoColor=39FF88"/>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=js,python,html,css"/>
-      <br/><br/>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://img.shields.io/badge/02%20%2F%20FRONTEND-101C15?style=for-the-badge"/>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,tailwind,vite,webpack"/>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://img.shields.io/badge/03%20%2F%20BACKEND-101C15?style=for-the-badge"/>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express"/>
-      <br/><br/>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://img.shields.io/badge/04%20%2F%20DATABASES-101C15?style=for-the-badge"/>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=mongodb,postgres"/>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://img.shields.io/badge/05%20%2F%20DEVELOPMENT%20ENVIRONMENT-101C15?style=for-the-badge"/>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,npm,vscode,apple"/>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <b>Languages &amp; Frontend</b>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,html,css,react,tailwind,vite,webpack&perline=8" alt="Languages and frontend technologies"/>
+</p>
+
+<p align="center">
+  <b>Backend &amp; Databases</b>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&perline=8" alt="Backend and database technologies"/>
+</p>
+
+<p align="center">
+  <b>Development Environment</b>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,npm,vscode,apple&perline=8" alt="Development tools"/>
+</p>
 
 ---
 
