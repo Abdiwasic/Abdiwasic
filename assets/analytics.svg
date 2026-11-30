@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290">
+<rect x="1" y="1" width="798" height="288" rx="10" fill="#080e0b" stroke="#254a35"/>
+<g font-family="monospace">
+<text x="25" y="29" fill="#39ff88" font-size="13" text-anchor="start" font-weight="bold">GITHUB ACTIVITY</text>
+<text x="775" y="29" fill="#91a69a" font-size="11" text-anchor="end" font-weight="normal">DEVELOPER ANALYTICS</text>
+<path d="M25 43 L775 43" stroke="#254a35"/>
+<path d="M400 58 L400 170" stroke="#254a35"/>
+<text x="25" y="66" fill="#39ff88" font-size="14" text-anchor="start" font-weight="normal">Statistics</text>
+<text x="425" y="66" fill="#39ff88" font-size="14" text-anchor="start" font-weight="normal">Most Used Languages</text>
+<text x="25" y="90" fill="#d4e4da" font-size="13" text-anchor="start" font-weight="normal">Commits (last year)</text>
+<text x="370" y="90" fill="#d4e4da" font-size="13" text-anchor="end" font-weight="normal">99</text>
+<text x="25" y="113" fill="#d4e4da" font-size="13" text-anchor="start" font-weight="normal">Pull requests (last year)</text>
+<text x="370" y="113" fill="#d4e4da" font-size="13" text-anchor="end" font-weight="normal">1</text>
+<text x="25" y="136" fill="#d4e4da" font-size="13" text-anchor="start" font-weight="normal">Stars earned</text>
+<text x="370" y="136" fill="#d4e4da" font-size="13" text-anchor="end" font-weight="normal">0</text>
+<text x="25" y="159" fill="#d4e4da" font-size="13" text-anchor="start" font-weight="normal">Issues (last year)</text>
+<text x="370" y="159" fill="#d4e4da" font-size="13" text-anchor="end" font-weight="normal">0</text>
+<rect x="425" y="79" width="143.63985776290332" height="7" fill="#f1e05a"/>
+<rect x="568.6398577629034" y="79" width="93.66992626679914" height="7" fill="#e34c26"/>
+<rect x="662.3097840297025" y="79" width="81.65036866600428" height="7" fill="#663399"/>
+<rect x="743.9601526957068" y="79" width="30.293364011922815" height="7" fill="#3572A5"/>
+<rect x="774.2535167076296" y="79" width="0.746483292370444" height="7" fill="#8b949e"/>
+<circle cx="430" cy="103" r="3" fill="#f1e05a"/>
+<text x="441" y="107" fill="#d4e4da" font-size="12" text-anchor="start" font-weight="normal">JavaScript</text>
+<text x="775" y="107" fill="#91a69a" font-size="12" text-anchor="end" font-weight="normal">41.0%</text>
+<circle cx="430" cy="122" r="3" fill="#e34c26"/>
+<text x="441" y="126" fill="#d4e4da" font-size="12" text-anchor="start" font-weight="normal">HTML</text>
+<text x="775" y="126" fill="#91a69a" font-size="12" text-anchor="end" font-weight="normal">26.8%</text>
+<circle cx="430" cy="141" r="3" fill="#663399"/>
+<text x="441" y="145" fill="#d4e4da" font-size="12" text-anchor="start" font-weight="normal">CSS</text>
+<text x="775" y="145" fill="#91a69a" font-size="12" text-anchor="end" font-weight="normal">23.3%</text>
+<circle cx="430" cy="160" r="3" fill="#3572A5"/>
+<text x="441" y="164" fill="#d4e4da" font-size="12" text-anchor="start" font-weight="normal">Python</text>
+<text x="775" y="164" fill="#91a69a" font-size="12" text-anchor="end" font-weight="normal">8.7%</text>
+<path d="M25 184 L775 184" stroke="#254a35"/>
+<path d="M267 201 L267 269" stroke="#254a35"/>
+<path d="M533 201 L533 269" stroke="#254a35"/>
+<text x="134" y="234" fill="#e6edf3" font-size="29" text-anchor="middle" font-weight="bold">126</text>
+<text x="134" y="258" fill="#91a69a" font-size="11" text-anchor="middle" font-weight="normal">CONTRIBUTIONS / YEAR</text>
+<text x="400" y="234" fill="#39ff88" font-size="29" text-anchor="middle" font-weight="bold">1</text>
+<text x="400" y="258" fill="#91a69a" font-size="11" text-anchor="middle" font-weight="normal">CURRENT STREAK</text>
+<text x="666" y="234" fill="#e6edf3" font-size="29" text-anchor="middle" font-weight="bold">3</text>
+<text x="666" y="258" fill="#91a69a" font-size="11" text-anchor="middle" font-weight="normal">LONGEST STREAK / YEAR</text>
+</g></svg>
