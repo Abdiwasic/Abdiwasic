@@ -63,12 +63,7 @@
 ## ❯ GitHub Analytics
 
 <p align="center">
-  <img width="38%" align="top" src="https://github-readme-stats.vercel.app/api?username=Abdiwasic&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9&custom_title=GitHub%20Statistics"/>
-  <img width="38%" align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdiwasic&layout=compact&hide_border=true&bg_color=00000000&title_color=39FF88&text_color=C9D1D9"/>
-</p>
-
-<p align="center">
-  <img width="38%" src="https://streak-stats.demolab.com?user=Abdiwasic&theme=dark&hide_border=true&background=00000000&ring=39FF88&fire=39FF88&currStreakLabel=39FF88"/>
+  <img src="./assets/analytics.svg" width="100%" alt="GitHub developer analytics"/>
 </p>
 
 ---
