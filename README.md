@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/matrix.svg" width="100%" alt="Matrix animated header"/>
+  <img src="./assets/matrix.gif" width="100%" alt="Matrix animated header"/>
 </p>
 
 <p align="center">
