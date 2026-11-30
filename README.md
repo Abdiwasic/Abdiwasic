@@ -63,12 +63,12 @@
 ## ❯ GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdiwasic&show_icons=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9&custom_title=GitHub%20Statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdiwasic&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF88&text_color=C9D1D9&langs_count=6"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abdiwasic&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9&custom_title=GitHub%20Statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdiwasic&layout=compact&hide_border=true&bg_color=00000000&title_color=39FF88&text_color=C9D1D9&card_width=400"/>
 </p>
 
 <p align="center">
-  <img width="85%" src="https://streak-stats.demolab.com?user=Abdiwasic&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88&hide_total_contributions=false"/>
+  <img width="60%" src="https://streak-stats.demolab.com?user=Abdiwasic&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88"/>
 </p>
 
 ---
