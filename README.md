@@ -15,38 +15,53 @@
 ## ❯ Who Am I?
 
 <p align="center">
-  <img src="./assets/identity.svg" width="100%" alt="Abdiwasic Khadar — Final-year undergraduate and aspiring software engineer based in Hargeisa, Somaliland"/>
+  <img src="./assets/identity.svg" width="100%" alt="Developer identity"/>
 </p>
 
-I'm a final-year undergraduate focused on building meaningful software, solving real-world problems, and exploring the intersection of software engineering and artificial intelligence.
-
-My goal is to develop intelligent, reliable applications while continuously strengthening my engineering fundamentals.
-
-> **Don't just write code. Engineer solutions.**
+> Building at the intersection of software engineering, intelligent systems, and real-world problem solving.
 
 ---
 
 ## ❯ Technical Arsenal
 
-### Programming & Markup Languages
-
-<img src="https://skillicons.dev/icons?i=js,python,html,css" alt="JavaScript, Python, HTML and CSS"/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite,webpack" alt="React, Tailwind CSS, Vite and Webpack"/>
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express"/>
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB and PostgreSQL"/>
-
-### Developer Tools & Environment
-
-<img src="https://skillicons.dev/icons?i=git,github,npm,vscode,apple" alt="Git, GitHub, npm, VS Code and macOS"/>
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://img.shields.io/badge/01%20%2F%20LANGUAGES-101C15?style=for-the-badge&logoColor=39FF88"/>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=js,python,html,css"/>
+      <br/><br/>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://img.shields.io/badge/02%20%2F%20FRONTEND-101C15?style=for-the-badge"/>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,tailwind,vite,webpack"/>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://img.shields.io/badge/03%20%2F%20BACKEND-101C15?style=for-the-badge"/>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express"/>
+      <br/><br/>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://img.shields.io/badge/04%20%2F%20DATABASES-101C15?style=for-the-badge"/>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=mongodb,postgres"/>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://img.shields.io/badge/05%20%2F%20DEVELOPMENT%20ENVIRONMENT-101C15?style=for-the-badge"/>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,npm,vscode,apple"/>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -63,15 +78,12 @@ My goal is to develop intelligent, reliable applications while continuously stre
 ## ❯ GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdiwasic&show_icons=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9" alt="GitHub statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Abdiwasic&show_icons=true&hide_rank=true&bg_color=080E0B&border_color=254A35&title_color=39FF88&icon_color=39FF88&text_color=D4E4DA"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdiwasic&layout=compact&bg_color=080E0B&border_color=254A35&title_color=39FF88&text_color=D4E4DA"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdiwasic&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF88&text_color=C9D1D9" alt="Most used programming languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Abdiwasic&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88" alt="Contribution streak"/>
+  <img width="75%" src="https://streak-stats.demolab.com?user=Abdiwasic&theme=dark&background=080E0B&border=254A35&ring=39FF88&fire=39FF88&currStreakLabel=39FF88&sideLabels=D4E4DA"/>
 </p>
 
 ---
@@ -83,14 +95,6 @@ My goal is to develop intelligent, reliable applications while continuously stre
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdiwasic/Abdiwasic/output/pacman-contribution-graph.svg"/>
   <img alt="Pac-Man contribution animation" src="https://raw.githubusercontent.com/Abdiwasic/Abdiwasic/output/pacman-contribution-graph-dark.svg"/>
 </picture>
-
----
-
-## ❯ 3D Contribution City
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution graph"/>
-</p>
 
 ---
 
