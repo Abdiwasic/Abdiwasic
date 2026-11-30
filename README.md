@@ -24,29 +24,34 @@
 
 ## ❯ Technical Arsenal
 
-<p align="center">
-  <b>Languages &amp; Frontend</b>
-</p>
+**Languages**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,html,css,react,tailwind,vite,webpack&perline=8" alt="Languages and frontend technologies"/>
-</p>
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=1572B6)
 
-<p align="center">
-  <b>Backend &amp; Databases</b>
-</p>
+**Frontend**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&perline=8" alt="Backend and database technologies"/>
-</p>
+![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Vite](https://img.shields.io/badge/Vite-161B22?style=for-the-badge&logo=vite&logoColor=646CFF)
+![Webpack](https://img.shields.io/badge/Webpack-161B22?style=for-the-badge&logo=webpack&logoColor=8DD6F9)
 
-<p align="center">
-  <b>Development Environment</b>
-</p>
+**Backend & Databases**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,npm,vscode,apple&perline=8" alt="Development tools"/>
-</p>
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=83CD29)
+![Express](https://img.shields.io/badge/Express-161B22?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+
+**Development Environment**
+
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)
+![npm](https://img.shields.io/badge/npm-161B22?style=for-the-badge&logo=npm&logoColor=CB3837)
+![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logoColor=007ACC)
+![macOS](https://img.shields.io/badge/macOS-161B22?style=for-the-badge&logo=apple&logoColor=white)
 
 ---
 
