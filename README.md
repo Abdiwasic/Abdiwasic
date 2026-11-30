@@ -7,19 +7,39 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abdiwasic&label=PROFILE+VIEWS&color=16a34a&style=flat-square"/>
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-16a34a?style=flat-square"/>
+  <img src="https://komarev.com/ghpvc/?username=Abdiwasic&label=PROFILE+VIEWS&color=166534&style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OPEN_TO-OPPORTUNITIES-166534?style=for-the-badge&logo=checkmarx&logoColor=white"/>
+  <a href="https://github.com/Abdiwasic?tab=followers">
+    <img src="https://img.shields.io/badge/FOLLOW_ME-161B22?style=for-the-badge&logo=github&logoColor=39FF88"/>
+  </a>
 </p>
+
 
 ---
 
-## ❯ Who Am I?
+## ❯ Identity.exe
 
-A final-year bachelor's student and aspiring software engineer with a passion for building meaningful technology.
+```diff
++ abdiwasic@macbook ~ % whoami
 
-I believe software engineering goes beyond writing code. It's about understanding problems, designing effective solutions, and continuously improving the way we build software.
+  NAME        Abdiwasic Khadar
+  EDUCATION   Final-year undergraduate
+  LOCATION    Hargeisa, Somaliland
+  FOCUS       Full-Stack Engineering
+  EXPLORING   AI & Software Architecture
+  OS          macOS
 
-My current focus is full-stack development, backend engineering, and exploring the intersection of software engineering and artificial intelligence.
++ STATUS      Open to opportunities
+```
+
+I'm fascinated by how technology transforms ideas into real-world solutions.
+
+My ambition is to build intelligent, reliable and meaningful software while continuously evolving as an engineer.
+
+> **Think deeply. Build intelligently. Never stop learning.**
+
+---
+
 
 ```javascript
 const developer = {
@@ -69,13 +89,19 @@ const developer = {
 
 ---
 
-## ❯ Current Mission
+## ❯ Mission Control
 
-- Build meaningful full-stack applications.
-- Strengthen my software engineering fundamentals.
-- Explore scalable backend architecture.
-- Build AI-powered software solutions.
-- Pursue internships and junior developer opportunities.
+`ENGINEERING ROADMAP // 2026–2027`
+
+| Objective | Mission | Status |
+|:---|:---|:---|
+| `01` | **Full-Stack Engineering** | ![Status](https://img.shields.io/badge/IN_PROGRESS-166534?style=flat-square) |
+| `02` | **Backend & Databases** | ![Status](https://img.shields.io/badge/IN_PROGRESS-166534?style=flat-square) |
+| `03` | **System Design** | ![Status](https://img.shields.io/badge/NEXT_OBJECTIVE-854d0e?style=flat-square) |
+| `04` | **AI-Powered Applications** | ![Status](https://img.shields.io/badge/EXPLORING-6d28d9?style=flat-square) |
+| `05` | **First Engineering Role** | ![Status](https://img.shields.io/badge/TARGET-166534?style=flat-square) |
+
+> Every project is a step toward becoming a better engineer.
 
 ---
 
