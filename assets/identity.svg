@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350">
+  <rect x="1" y="1" width="798" height="348" rx="12" fill="#080e0b" stroke="#254a35"/>
+  <path d="M13 1 H787 Q799 1 799 13 V43 H1 V13 Q1 1 13 1" fill="#17221c"/>
+
+  <circle cx="23" cy="22" r="6" fill="#ff5f57"/>
+  <circle cx="43" cy="22" r="6" fill="#febc2e"/>
+  <circle cx="63" cy="22" r="6" fill="#28c840"/>
+
+  <g font-family="monospace">
+    <text x="400" y="27" font-size="14" text-anchor="middle" fill="#91a69a">abdiwasic@macbook — zsh</text>
+
+    <text x="28" y="78" fill="#39ff88" font-size="16">❯ whoami</text>
+
+    <text x="28" y="117" fill="#e6f7ec" font-size="29" font-weight="bold">Abdiwasic Khadar</text>
+
+    <text x="28" y="143" fill="#94a89b" font-size="15">Final-year undergraduate · Aspiring Software Engineer</text>
+
+    <path d="M28 161 H772" stroke="#254a35"/>
+
+    <g fill="#39ff88" font-size="14">
+      <text x="28" y="188">LOCATION</text>
+      <text x="28" y="217">FOCUS</text>
+      <text x="28" y="246">EXPLORING</text>
+      <text x="28" y="275">ENVIRONMENT</text>
+      <text x="28" y="304">STATUS</text>
+    </g>
+
+    <g fill="#d4e4da" font-size="15">
+      <text x="190" y="188">Hargeisa, Somaliland</text>
+      <text x="190" y="217">Full-Stack Engineering</text>
+      <text x="190" y="246">Artificial Intelligence &amp; System Design</text>
+      <text x="190" y="275">macOS</text>
+      <text x="190" y="304">Open to opportunities</text>
+    </g>
+
+    <text x="28" y="332" fill="#39ff88" font-size="16">❯</text>
+
+    <rect x="48" y="318" width="9" height="16" fill="#39ff88">
+      <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
